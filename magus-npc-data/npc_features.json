@@ -1,0 +1,303 @@
+[
+    {
+        "id": "mg_npc_siphoner_bite",
+        "name": "Bite",
+        "type": "Weapon",
+        "weapon_type": "Melee",
+        "origin":
+        {
+            "name": "Siphoner",
+            "type": "Class",
+            "base": true
+        },
+        "locked": false,
+        "effect": "On Hit:<ul><li>If the Siphoner is Invigorated, the target must make a Systems Save or become Impaired until the end of their next turn.</li><li>The Siphoner becomes Invigorated until the end of its next turn.</li></ul>",
+        "damage":
+        [
+            {
+                "type": "Kinetic",
+                "damage":
+                [
+                    6,
+                    8,
+                    10
+                ]
+            }
+        ],
+        "attack_bonus":
+        [
+            1,
+            2,
+            3
+        ],
+        "range":
+        [
+            {
+                "type": "Threat",
+                "val": 1
+            }
+        ]
+    },
+    {
+        "id": "mg_npc_siphoner_absorption",
+        "name": "Absorption Drive",
+        "type": "System",
+        "origin":
+        {
+            "name": "Siphoner",
+            "type": "Class",
+            "base": false
+        },
+        "locked": false,
+        "effect": "Whenever the Siphoner is hit by an attack that deals any Energy damage, it becomes Invigorated until the end of its next turn."
+    },
+    {
+        "id": "mg_npc_siphoner_invigoration_override",
+        "name": "Invigoration Override",
+        "type": "Trait",
+        "origin":
+        {
+            "name": "Siphoner",
+            "type": "Class",
+            "base": true
+        },
+        "locked": false,
+        "effect": "While the Siphoner is Impaired, Jammed, or has any marked Burn, it cannot become Invigorated."
+    },
+
+    {
+        "id": "mg_npc_siphoner_unnatural_dodge",
+        "name": "Unnatural Dodge",
+        "origin":
+        {
+            "type": "Class",
+            "name": "Siphoner",
+            "base": true
+        },
+        "locked": false,
+        "type": "Reaction",
+        "effect": "The Siphoner gains Resistance to all damage from the triggering attack and may Teleport up to 2 spaces in any direction.",
+        "tags":
+        [
+            {
+                "id": "tg_reaction"
+            }
+        ],
+        "trigger": "The Siphoner is hit by a melee or ranged attack while Invigorated."
+    },
+    {
+        "id": "mg_npc_siphoner_unholy_flight",
+        "name": "Unholy Flight",
+        "type": "Trait",
+        "origin":
+        {
+            "name": "Siphoner",
+            "type": "Class",
+            "base": false
+        },
+        "locked": false,
+        "effect": "While the Siphoner is Invigorated, after it moves or boosts it may Teleport up to 3 spaces in any direction."
+    },
+    {
+        "id": "mg_npc_siphoner_siphoning_aura",
+        "name": "Siphoning Aura",
+        "type": "Weapon",
+        "weapon_type": "Melee",
+        "origin":
+        {
+            "name": "Siphoner",
+            "type": "Class",
+            "base": false
+        },
+        "locked": false,
+        "effect": "On Hit: The Siphoner restores {2/4/6} HP and becomes Invigorated until the end of its next turn.",
+        "damage":
+        [
+            {
+                "type": "Kinetic",
+                "damage":
+                [
+                    2,
+                    4,
+                    6
+                ]
+            }
+        ],
+        "attack_bonus":
+        [
+            1,
+            2,
+            3
+        ],
+        "range":
+        [
+            {
+                "type": "Burst",
+                "val": 3
+            }
+        ],
+        "tags": [
+            {
+                "id": "tg_recharge",
+                "val": 5
+            }
+        ]
+    },
+    {
+        "id": "mg_npc_siphoner_aim",
+        "name": "Siphoned Aim",
+        "type": "Trait",
+        "origin":
+        {
+            "name": "Siphoner",
+            "type": "Class",
+            "base": true
+        },
+        "locked": false,
+        "effect": "While the Siphoner is Invigorated, it gains +1 Accuracy on all attacks."
+    },
+    {
+        "id": "mg_npc_thrallmaker_weaken",
+        "name": "Weaken",
+        "origin": {
+          "type": "Class",
+          "name": "Thrallmaker",
+          "base": true
+        },
+        "locked": false,
+        "type": "Tech",
+        "effect": "The Thrallmaker makes a tech attack against a character within Sensors. On a success, the target takes {1/2/3} heat and is Slowed until the end of their next turn. If the Thrallmaker is Invigorated, the target takes an additional 2 heat.",
+        "attack_bonus": [
+            1,
+            2,
+            3
+        ],
+        "tags": [{
+            "id": "tg_quick_tech"
+          }
+        ],
+        "tech_type": "Quick"
+    },
+    {
+        "id": "mg_npc_thrallmaker_enthrall",
+        "name": "Enthrall",
+        "origin": {
+          "type": "Class",
+          "name": "Thrallmaker",
+          "base": true
+        },
+        "locked": false,
+        "type": "Tech",
+        "effect": "The Thrallmaker makes a tech attack against a character within Sensors. On a success, choose a character (including the Thrallmaker) within range 10 of the target, ignoring line of sight. At the end of the target's next turn, if the target has not dealt any damage or heat to the chosen character since this tech attack hit, the target takes {4/5/6} heat, and the Thrallmaker becomes Invigorated until the end of its next turn.",
+        "attack_bonus": [
+            1,
+            2,
+            3
+        ],
+        "tags": [{
+            "id": "tg_quick_tech"
+          }
+        ],
+        "tech_type": "Quick"
+    },
+    {
+        "id": "mg_npc_thrallmaker_absorption",
+        "name": "Absorption Drive",
+        "type": "System",
+        "origin":
+        {
+            "name": "Thrallmaker",
+            "type": "Class",
+            "base": true
+        },
+        "locked": false,
+        "effect": "Whenever the Thrallmaker is hit by an attack that deals any Energy damage, it becomes Invigorated until the end of its next turn."
+    },
+    {
+        "id": "mg_npc_thrallmaker_invigoration_override",
+        "name": "Invigoration Override",
+        "type": "Trait",
+        "origin":
+        {
+            "name": "Thrallmaker",
+            "type": "Class",
+            "base": true
+        },
+        "locked": false,
+        "effect": "While the Thrallmaker is Impaired, Jammed, or has any marked Burn, it cannot become Invigorated."
+    },
+    {
+        "id": "mg_npc_enchanter_absorption",
+        "name": "Absorption Drive",
+        "type": "System",
+        "origin":
+        {
+            "name": "Enchanter",
+            "type": "Class",
+            "base": true
+        },
+        "locked": false,
+        "effect": "Whenever the Enchanter is hit by an attack that deals any Energy damage, it becomes Invigorated until the end of its next turn."
+    },
+    {
+        "id": "mg_npc_enchanter_invigoration_override",
+        "name": "Invigoration Override",
+        "type": "Trait",
+        "origin":
+        {
+            "name": "Enchanter",
+            "type": "Class",
+            "base": true
+        },
+        "locked": false,
+        "effect": "While the Enchanter is Impaired, Jammed, or has any marked Burn, it cannot become Invigorated."
+    },
+    {
+        "id": "mg_npc_enchanter_invigorated_targeting",
+        "name": "Invigorated Targeting",
+        "type": "Trait",
+        "origin":
+        {
+            "name": "Enchanter",
+            "type": "Class",
+            "base": true
+        },
+        "locked": false,
+        "effect": "While the Enchanter is Invigorated, allied characters within Sensors and line of sight gain +1 Accuracy to all attacks."
+    },
+    {
+        "id": "mg_npc_enchanter_invigorating_shield",
+        "name": "Invigorating Shield",
+        "type": "System",
+        "origin":
+        {
+            "name": "Enchanter",
+            "type": "Class",
+            "base": true
+        },
+        "locked": false,
+        "effect": "The Enchanter diverts some of its energy to a nearby mech, providing protection. The Enchanter or an allied character within Sensors gains Resistance to damage and heat from the next attack that hits it. This effect is not cumulative. When this shield reduces damage or heat, the Enchanter becomes Invigorated until the end of its next turn.",
+        "tags": [
+            {
+                "id": "tg_recharge",
+                "val": 4
+            },
+            {
+                "id": "tg_quick_action"
+            }
+        ]
+    },
+    {
+        "id": "mg_npc_enchanter_interception_targeting",
+        "name": "Interception Targeting",
+        "type": "Trait",
+        "origin":
+        {
+            "name": "Enchanter",
+            "type": "Class",
+            "base": false
+        },
+        "locked": false,
+        "effect": "Characters benefitting from the Enchanter's \"Invigorated Targeting\" also get +1 Accuracy on all checks and saves."
+    }
+]

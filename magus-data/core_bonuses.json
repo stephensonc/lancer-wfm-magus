@@ -1,0 +1,59 @@
+[
+    {
+        "id": "cb_magus_1",
+        "name": "Permet Attunement",
+        "source": "VNDI",
+        "effect": "Your HP decreases by 4. You gain 2 SP.",
+        "description": "",
+        "bonuses":[
+            {
+                "id": "hp",
+                "val": -4
+            },
+            {
+                "id": "sp",
+                "val": 2
+            }
+        ]
+    },
+    {
+        "id": "cb_magus_2",
+        "name": "Magus-bit Coordination Suite",
+        "source": "VNDI",
+        "effect": "When you hit with a tech attack, the next instance of damage dealt by one of your drones can't be reduced in any way.",
+        "description": ""
+    },
+    {
+        "id": "cb_magus_3",
+        "name": "Data Storm Shielding",
+        "source": "VNDI",
+        "effect": "1/round, as a reaction whenever an allied character within line of sight and Sensors is targeted by a tech attack or has to make a Check or Save, you may take the Bolster tech action on that character.",
+        "description": "",
+        "actions": [
+            {
+                "name": "Data Storm Shielding",
+                "activation": "Reaction",
+                "frequency": "1/round",
+                "trigger": "An allied character in line of sight and Sensors is targeted by a tech attack or has to make a Check or Save.",
+                "detail": "Make a Bolster tech action on that allied character."
+            }
+        ]
+    },
+    {
+        "id": "cb_magus_4",
+        "name": "Compact Reactor",
+        "source": "VNDI",
+        "effect": "You lose 2 heat cap. You gain 2 Sensors",
+        "description": "",
+        "bonuses": [
+             {
+                "id": "heatcap",
+                "val": -2
+             },
+             {
+                "id": "sensor",
+                "val": 2
+             }
+        ]
+    }
+]

@@ -1,0 +1,135 @@
+[
+    {
+        "id": "mw_broom_laser",
+        "name": "Variable Rod Cannon",
+        "mount": "Main",
+        "type": "Cannon",
+        "damage": [
+          {
+            "type": "Variable",
+            "val": "1d6+1"
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ],
+        "actions": [
+            {
+                "name": "Activate Quadra Thrusters",
+                "activation": "Full",
+                "frequency": "1/scene",
+                "detail": "You may fly up to twice your speed in any direction. If you do not have another flight system, you must end this movement on the ground or another solid surface, or else immediately begin falling."
+            }
+        ],
+        "source": "VNDI",
+        "license": "Caliburn",
+        "license_level": 2,
+        "description": "",
+        "license_id": "mf_magus"
+    },
+    {
+        "id": "mw_magus_bits",
+        "name": "Escutcheon",
+        "mount": "Main",
+        "type": "Nexus",
+        "source": "VNDI",
+        "license": "Caliburn",
+        "license_level": 3,
+        "sp": 1,
+        "tags":[
+            {
+                "id": "tg_unique"
+            }
+        ],
+        "profiles": [
+            {
+                "name": "Magus Array",
+                "damage": [
+                    {
+                    "type": "Energy",
+                    "val": "2d3+1"
+                    }
+                ],
+                "range": [
+                    {
+                    "type": "Range",
+                    "val": 10
+                    }
+                ],
+                "effect": "Your orbiting Magus Bit Staves act in tandem as one Nexus weapon.",
+                "actions": [
+                    {
+                    "name": "Retract Magus Bits",
+                    "activation": "Protocol",
+                    "detail": "Recall your Magus Bit Staves to your mech to activate \"Bit On Form\"."
+                    },
+                    {
+                    "name": "Form Escutcheon",
+                    "activation": "Protocol",
+                    "detail": "Direct your Magus Bit Staves to connect together, forming the \"Permet Shield\" profile."
+                    }
+                ]
+            },
+            { 
+                "name": "Bit On Form",
+                "effect": "You may move up to an additional 3 spaces when you Boost.",
+                "no_attack": true,
+                "synergies": [
+                {
+                    "locations": ["boost"],
+                    "detail": "You may move up to an additional 3 spaces."
+                }
+                ],
+                "actions": [
+                {
+                    "name": "Re-form Escutcheon",
+                    "activation": "Protocol",
+                    "detail": "Detach your Magus Bit Staves and connect them together to form the \"Permet Shield\" profile."
+                },
+                {
+                    "name": "Form Magus Array",
+                    "activation": "Free",
+                    "detail": "Detach your Magus Bit Staves and have them orbit your mech, making up the \"Magus Array\" profile."
+                }
+                ]
+            },
+            {
+                "name": "Permet Shield",
+                "damage": [
+                {
+                    "type": "Kinetic",
+                    "val": "1d3+1"
+                }
+                ],
+                "range": [
+                {
+                    "type": "Threat",
+                    "val": 2
+                }
+                ],
+                "effect": "This weapon is no longer a Nexus and is treated as a Melee weapon. Your Armor is increased by 1, up to a maximum of 3",
+                "bonuses": [{
+                    "id": "armor",
+                    "val": 1
+                }],
+                "actions": [
+                {
+                    "name": "Retract Magus Bits",
+                    "activation": "Protocol",
+                    "detail": "Separate your shield pieces and re-attach them to your mech to activate \"Bit On Form\"."
+                },
+                {
+                    "name": "Form Magus Array",
+                    "activation": "Free",
+                    "detail": "Separate your Magus Bit Staves and have them orbit your mech, making up the \"Magus Array\" profile."
+                }
+                ]
+            }
+        ],
+        "description": "The Vanadis Institute's research into Permet Attunement has enabled configurable arrays of controlled drones well beyond even those deployed by most HORUS pattern groups.",
+        "license_id": "mf_magus"
+    }
+]

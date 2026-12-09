@@ -1,0 +1,92 @@
+[
+    {
+        "id": "mg_npc_class_siphoner",
+        "name": "Siphoner",
+        "role": "striker",
+        "info": {
+            "flavor": "Yet another downside of the Magus Format lies in that if a pilot dies from Data Storm exposure, they become inseparable from their chassis and haunt the battlefield, behaving in almost animalistic ways.",
+            "tactics": "The Siphoner is a fast and evasive unit that seeks to take the brunt of enemy status effects and conditions. It can become Invigorated by taking specific actions, and gains tremendous speed and consistency benefits while Invigorated. Be careful, though, as this NPC cannot gain these benefits if it is afflicted with certain statuses and conditions, making it a priority target for hacking suppression."
+        },
+        "base_features": ["mg_npc_siphoner_bite", "mg_npc_siphoner_invigoration_override", "mg_npc_siphoner_aim", "mg_npc_siphoner_unnatural_dodge"],
+        "optional_features": ["mg_npc_siphoner_siphoning_aura", "mg_npc_siphoner_unholy_flight", "mg_npc_siphoner_absorption"],
+        "power": 100,
+        "stats": {
+            "activations": [1, 1, 1],
+            "stress": [1, 1, 1],
+            "structure": [1, 1, 1],
+            "hp": [15, 20, 25],
+            "armor": [0, 0, 0],
+            "evade": [10, 12, 14],
+            "edef": [6, 8, 10],
+            "heatcap": [10, 10, 10],
+            "hull": [-2, -2, -2],
+            "agility": [2, 2, 2],
+            "systems": [1, 1, 1],
+            "engineering": [0, 0, 0],
+            "speed": [4, 4, 4],
+            "sensor": [5, 5, 5],
+            "save": [11, 13, 15],
+            "size": [[1, 2], [1, 2], [1, 2]]
+        }
+    },
+    {
+        "id": "mg_npc_class_thrallmaker",
+        "name": "Thrallmaker",
+        "role": "controller",
+        "info": {
+            "flavor": "Yet another downside of the Magus Format lies in that if a pilot dies from Data Storm exposure, they become inseparable from their chassis and haunt the battlefield, behaving in almost animalistic ways.",
+            "tactics": "The Thrallmaker is a fast and evasive unit that seeks to take the brunt of enemy status effects and conditions. It can become Invigorated by taking specific actions, and gains tremendous speed and consistency benefits while Invigorated. Be careful, though, as this NPC cannot gain these benefits if it is afflicted with certain statuses and conditions, making it a priority target for hacking suppression."
+        },
+        "base_features": ["mg_npc_thrallmaker_weaken", "mg_npc_thrallmaker_enthrall", "mg_npc_thrallmaker_absorption", "mg_npc_thrallmaker_invigoration_override"],
+        "optional_features": [],
+        "power": 100,
+        "stats": {
+            "activations": [1, 1, 1],
+            "stress": [1, 1, 1],
+            "structure": [1, 1, 1],
+            "hp": [10, 15, 20],
+            "armor": [0, 0, 0],
+            "evade": [6, 8, 10],
+            "edef": [10, 12, 14],
+            "heatcap": [10, 10, 10],
+            "hull": [-2, -2, -2],
+            "agility": [1, 1, 1],
+            "systems": [2, 2, 2],
+            "engineering": [0, 0, 0],
+            "speed": [5, 5, 5],
+            "sensor": [15, 15, 15],
+            "save": [11, 13, 15],
+            "size": [[1], [1], [1]]
+        }
+    },
+    {
+        "id": "mg_npc_class_enchanter",
+        "name": "Enchanter",
+        "role": "support",
+        "info": {
+            "flavor": "Yet another downside of the Magus Format lies in that if a pilot dies from Data Storm exposure, they become inseparable from their chassis and haunt the battlefield, behaving in almost animalistic ways.",
+            "tactics": "The Enchanter is a slow frontline support unit that can taunt enemy crowd control effects by threatening powerful buffs to its NPC allies. It can become Invigorated, and gains tremendous speed and supportive benefits while Invigorated. Be careful, though, as this NPC cannot gain these benefits if it is afflicted with certain statuses and conditions, making it a priority target for hacking suppression."
+        },
+        "base_features": ["mg_npc_enchanter_absorption", "mg_npc_enchanter_invigoration_override", "mg_npc_enchanter_invigorated_targeting", "mg_npc_enchanter_invigorating_shield"],
+        "optional_features": ["mg_npc_enchanter_interception_targeting"],
+        "power": 100,
+        "stats": {
+            "activations": [1, 1, 1],
+            "stress": [1, 1, 1],
+            "structure": [1, 1, 1],
+            "hp": [15, 20, 21],
+            "armor": [1, 1, 1],
+            "evade": [10, 12, 14],
+            "edef": [6, 8, 10],
+            "heatcap": [8, 8, 8],
+            "hull": [-2, -2, -2],
+            "agility": [1, 1, 1],
+            "systems": [1, 1, 1],
+            "engineering": [0, 0, 0],
+            "speed": [4, 4, 4],
+            "sensor": [10, 10, 15],
+            "save": [11, 13, 15],
+            "size": [[2], [2], [2]]
+        }
+    }
+]

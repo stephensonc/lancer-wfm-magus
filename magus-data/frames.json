@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mf_magus",
+    "source": "VNDI",
+    "name": "Caliburn",
+    "mechtype": ["Striker", "Controller"],
+    "y_pos": 13,
+    "license_level": 2,
+    "description": "<p></p>",
+    "mounts": ["Main/Aux", "Flex"],
+    "stats": {
+      "size": 1,
+      "stress": 4,
+      "structure": 4,
+      "armor": 0,
+      "hp": 7,
+      "evasion": 8,
+      "edef": 10,
+      "heatcap": 6,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 1,
+      "save": 11, 
+      "speed": 4,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "Magus-bit Construction",
+        "description": "When you install a ranged weapon on the Caliburn (or for each weapon when you perform a Full Repair), as long as it deals any Energy damage you may change its weapon type to Nexus. If you do, it gains Heat 2."
+      },
+      {
+        "name": "Permet Resistance",
+        "description": "The Caliburn has Resistance to Energy damage."
+      }
+    ],
+    "core_system": {
+      "name": "Quiet Zero",
+      "description": "No one knew the true extent of Permet-based mental intrusion abilities until the Vanadis Institute unveiled Quiet Zero.",
+      "active_name": "Disable Permet Limiters",
+      "active_effect": "Choose one of the following:<br><ul><li>Gain control of all enemy drones and deployables in the current Scene.</li><li>Choose a hostile character within Sensors, ignoring line of sight. If that character has 1 Structure remaining (or maximum), they must make a Systems Save or you gain control of that character for the rest of the Scene. If the enemy has more than 1 Structure or passes the Systems Save, they are Stunned until the end of their next turn.</li></ul><br>For the rest of the Scene, you may use \"Magus Bit Integrated Weaponry\" any number of times.",
+      "use": "Encounter",
+      "activation": "Full Tech",
+      "passive_name": "Magus Bit Integrated Weaponry",
+      "passive_effect": "1/Scene, when you make a ranged or tech attack, you may draw range and line of sight for the attack from one of your deployed drones that is within Sensors, ignoring line of sight between you and the chosen drone.",
+      "tags":[
+        {
+          "id": "tg_heat_self",
+          "val": 4
+        }
+      ]
+    },
+    "data_type": "frame",
+    "aptitude": {},
+    "image_url": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.wikia.nocookie.net%2Fgundam%2Fimages%2F9%2F98%2FGundam_calibarn_front_lineart_color.png%2Frevision%2Flatest%3Fcb%3D20230625084526&f=1&nofb=1&ipt=cc30e7564934ffc6ac73c0bc2f9e183111f7c5e0007223497af110f0ef668088&ipo=images",
+    "license_id": "mf_magus"
+  }
+]

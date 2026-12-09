@@ -1,0 +1,9 @@
+{
+  "name": "Lancer Magus Data",
+  "author": "Chris Stephenson",
+  "description": "Content for my homebrew campaign, Magus",
+  "item_prefix": "magus",
+  "version": "0.2.3",
+  "image_url": "",
+  "website": ""
+}
