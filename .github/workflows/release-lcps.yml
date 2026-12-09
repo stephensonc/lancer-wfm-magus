@@ -41,9 +41,7 @@ jobs:
           # An optional flag which indicates if artifact read or upload errors should fail the build.
           artifactErrorsFailBuild: "true" # optional, default is 
           # An optional set of paths representing artifacts to upload to the release. This may be a single path or a comma delimited list of paths (or globs)
-          artifact: "magus-data.lcp"
-          # An optional set of paths representing artifacts to upload to the release. This may be a single path or a comma delimited list of paths (or globs)
-          artifacts: # optional, default is 
+          artifacts: "magus-data.lcp"
           # The content type of the artifact. Defaults to raw
           artifactContentType: # optional, default is 
           # An optional body for the release.
@@ -93,7 +91,7 @@ jobs:
           # An optional tag for the release. If this is omitted the git ref will be used (if it is a tag).
           tag: # optional, default is 
           # The Github token.
-          token: # optional, default is ${{ github.token }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           # When allowUpdates is enabled, this will fail the action if the release it is updating is not a draft or a prerelease.
           updateOnlyUnreleased: # optional, default is false
         
@@ -107,9 +105,7 @@ jobs:
           # An optional flag which indicates if artifact read or upload errors should fail the build.
           artifactErrorsFailBuild: "true" # optional, default is 
           # An optional set of paths representing artifacts to upload to the release. This may be a single path or a comma delimited list of paths (or globs)
-          artifact: "magus-npc-data.lcp"
-          # An optional set of paths representing artifacts to upload to the release. This may be a single path or a comma delimited list of paths (or globs)
-          artifacts: # optional, default is 
+          artifacts: "magus-npc-data.lcp"
           # The content type of the artifact. Defaults to raw
           artifactContentType: # optional, default is 
           # An optional body for the release.
@@ -159,6 +155,6 @@ jobs:
           # An optional tag for the release. If this is omitted the git ref will be used (if it is a tag).
           tag: # optional, default is 
           # The Github token.
-          token: # optional, default is ${{ github.token }}
+          token: ${{ secrets.GITHUB_TOKEN }}# optional, default is ${{ github.token }}
           # When allowUpdates is enabled, this will fail the action if the release it is updating is not a draft or a prerelease.
           updateOnlyUnreleased: # optional, default is false
