@@ -24,7 +24,10 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Fetch tag for player data
-        run: echo "player-tag=$(cat ./magus-data/lcp_manifest.json | grep -E '"version":[\s\"]*(\d+\.\d+\.\d+)[\"]*')" >> "$GITHUB_ENV"
+        run: echo "player-tag=$((cat ./magus-data/lcp_manifest.json | grep -E '"version":[\s\"]*(\d+\.\d+\.\d+)[\"]*'))" >> "$GITHUB_ENV"
+
+      - name: Fetch tag for npc data
+        run: echo "npc-tag=$((cat ./magus-npc-data/lcp_manifest.json | grep -E '"version":[\s\"]*(\d+\.\d+\.\d+)[\"]*'))" >> "$GITHUB_ENV"
       # Runs a single command using the runners shell
       - name: Archive player-side data
         run: git archive --format=zip --output=magus-data.lcp HEAD:magus-data
@@ -44,7 +47,7 @@ jobs:
           allowUpdates: "true"
           # An optional set of paths representing artifacts to upload to the release. This may be a single path or a comma delimited list of paths (or globs)
           artifacts: "magus-data.lcp"
-          tag: "$player-tag"
+          tag: "${player-tag}"
           # The Github token.
           token: ${{ secrets.GITHUB_TOKEN }}
         
@@ -57,7 +60,7 @@ jobs:
           allowUpdates: "true"
           # An optional set of paths representing artifacts to upload to the release. This may be a single path or a comma delimited list of paths (or globs)
           artifacts: "magus-npc-data.lcp"
-          tag: # optional, default is 
+          tag: "${npc-tag}"
           # The Github token.
           token: ${{ secrets.GITHUB_TOKEN }}# optional, default is ${{ github.token }}
           # When allowUpdates is enabled, this will fail the action if the release it is updating is not a draft or a prerelease.
