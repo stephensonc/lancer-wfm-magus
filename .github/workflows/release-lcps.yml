@@ -25,11 +25,11 @@ jobs:
 
       - name: Fetch tag for player data
         id: player-data
-        run: echo "player-tag=$(grep -Eo '"version":[\s\"]*(\d+\.\d+\.\d+)[\"]*' ./magus-data/lcp_manifest.json)" >> "$GITHUB_OUTPUT"
+        run: echo "player-tag=$(grep -Po '"version":[ \"]*\K(\d+\.\d+\.\d+)' ./magus-data/lcp_manifest.json)" >> "$GITHUB_OUTPUT"
 
       - name: Fetch tag for npc data
         id: npc-data
-        run: echo "npc-tag=$(grep -Eo '"version":[\s\"]*(\d+\.\d+\.\d+)[\"]*' ./magus-npc-data/lcp_manifest.json)" >> "$GITHUB_OUTPUT"
+        run: echo "npc-tag=$(grep -Po '"version":[ \"]*\K(\d+\.\d+\.\d+)' ./magus-npc-data/lcp_manifest.json)" >> "$GITHUB_OUTPUT"
       
       # Runs a single command using the runners shell
       - name: Archive player-side data
