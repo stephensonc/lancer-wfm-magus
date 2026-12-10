@@ -67,7 +67,7 @@ jobs:
           allowUpdates: "true"
           # An optional set of paths representing artifacts to upload to the release. This may be a single path or a comma delimited list of paths (or globs)
           artifacts: "magus-npc-data.lcp"
-          tag: "${npc-tag}"
+          tag: "$NPC_TAG"
           # The Github token.
           token: ${{ secrets.GITHUB_TOKEN }}# optional, default is ${{ github.token }}
           # When allowUpdates is enabled, this will fail the action if the release it is updating is not a draft or a prerelease.
