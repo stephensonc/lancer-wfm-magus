@@ -24,10 +24,10 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Fetch tag for player data
-        run: echo "player-tag=$(cat ./magus-data/lcp_manifest.json | grep -Eo '"version":[\s\"]*(\d+\.\d+\.\d+)[\"]*')" >> "$GITHUB_ENV"
+        run: echo "player-tag=$(grep -Eo '"version":[\s\"]*(\d+\.\d+\.\d+)[\"]*' ./magus-data/lcp_manifest.json)" >> "$GITHUB_ENV"
 
       - name: Fetch tag for npc data
-        run: echo "npc-tag=$(cat ./magus-npc-data/lcp_manifest.json | grep -Eo '"version":[\s\"]*(\d+\.\d+\.\d+)[\"]*')" >> "$GITHUB_ENV"
+        run: echo "npc-tag=$(grep -Eo '"version":[\s\"]*(\d+\.\d+\.\d+)[\"]*' ./magus-npc-data/lcp_manifest.json)" >> "$GITHUB_ENV"
       # Runs a single command using the runners shell
       - name: Archive player-side data
         run: git archive --format=zip --output=magus-data.lcp HEAD:magus-data
