@@ -1,95 +1,30 @@
 [
-    {
-    "id": "ms_magus_format_1",
-    "name": "Magus Format",
-    "talent_item": true,
-    "talent_id": "t_magus_pilot",
-    "talent_rank": 1,
-    "sp": 0,
-    "tags": [
-      {
-        "id": "tg_unique"
-      }
-    ],
-    "source": "",
-    "license": "VNDI",
-    "license_level": 0,
-    "effect": "Your mech gains the \"Activate Magus Format\" Protocol.",
-    "actions":[
-        {
-          "name": "Activate Magus Format",
-          "activation": "Protocol",
-          "detail": "Choose to activate any number of the following effects:<br><ul><li>Gain +1 Accuracy on all attacks with Nexus weapons.</li><li>Whenever you crit with a Nexus weapon, the attack deals bonus damage equal to the number of drones you currently have deployed.</li><li>Your Nexus weapons gain Overkill.</li></ul><br>The chosen effects, while active, each last until the end of the Scene or until deactivated as a protocol. At the end of your turn, you take AP Energy damage equal to the total number of active effects from this system."
-        },
-        {
-          "name": "Deactivate Magus Format",
-          "activation": "Protocol",
-          "detail": "Deactivate any active effects from this system."
-        }
-    ],
-    "description": "Gained from the <i>Magus Pilot: Rank I</i> pilot talent.",
-    "license_id": ""
-  },
-  {
-    "id": "ms_magus_format_2",
-    "name": "Enhanced Magus Format",
-    "talent_item": true,
-    "talent_id": "t_magus_pilot",
-    "talent_rank": 2,
-    "sp": 0,
-    "tags": [
-      {
-        "id": "tg_unique"
-      }
-    ],
-    "source": "",
-    "license": "VNDI",
-    "license_level": 0,
-    "effect": "Your mech gains the \"Activate Magus Format\" Protocol.",
-    "actions":[
-        {
-          "name": "Activate Magus Format",
-          "activation": "Protocol",
-          "detail": "Choose to activate any number of the following effects:<br><ul><li>Gain +1 Accuracy on all attacks with Nexus weapons.</li><li>Whenever you crit with a Nexus weapon, the attack deals bonus damage equal to the number of Drones you currently have deployed.</li><li>Your Nexus weapons gain Overkill.</li><li>As a free action, you may move a Drone you control 2 spaces in any direction if it is in Sensors.</li><li>When you consume Lock On as part of an attack with a Nexus or Drone and perform a critical hit, you may deploy or redeploy a Drone as a free action.</li><li>When a Drone you control would deal damage, it deals an additional 2 Energy damage.</li></ul><br>The chosen effects, while active, each last until the end of the Scene or until deactivated as a protocol. At the end of your turn, you take AP Energy damage equal to the total number of active effects from this system."
-        },
-        {
-          "name": "Deactivate Magus Format",
-          "activation": "Protocol",
-          "detail": "Deactivate any active effects from this system."
-        }
-    ],
-    "description": "Gained from the <i>Magus Pilot: Rank II</i> pilot talent.",
-    "license_id": ""
-  },
   {
     "id": "ms_magus_format_3",
-    "name": "Ultimate Magus Format",
-    "talent_item": true,
-    "talent_id": "t_magus_pilot",
-    "talent_rank": 3,
-    "sp": 0,
+    "name": "MAGUS Format",
+    "sp": 4,
     "tags": [
       {
         "id": "tg_unique"
       }
     ],
     "source": "",
-    "license": "VNDI",
-    "license_level": 0,
-    "effect": "Your mech gains the \"Activate Magus Format\" Protocol. While you have all \"Activate Magus Format\" effects active, increase Sensors by 5, and you may draw Sensors from any Drone you control within your mech's Sensors.",
+    "license": "Caliburn",
+    "license_level": 2,
+    "effect": "Your mech gains the \"Activate MAGUS Format\" Protocol. While you have all \"Activate MAGUS Format\" effects active, increase Sensors by 5, and you may draw Sensors from any Drone you control within your mech's Sensors.",
     "actions":[
         {
-          "name": "Activate Magus Format",
+          "name": "Activate MAGUS Format",
           "activation": "Protocol",
           "detail": "Choose to activate any number of the following effects:<br><ul><li>Gain +1 Accuracy on all attacks with Nexus weapons.</li><li>Whenever you crit with a Nexus weapon, the attack deals bonus damage equal to the number of Drones you currently have deployed.</li><li>Your Nexus weapons gain Overkill.</li><li>As a free action, you may move a Drone you control 2 spaces in any direction if it is in Sensors.</li><li>When you consume Lock On as part of an attack with a Nexus or Drone and perform a critical hit, you may deploy or redeploy a Drone as a free action.</li><li>When a Drone you control would deal damage, it deals an additional 2 Energy damage.</li></ul><br>The chosen effects, while active, each last until the end of the Scene or until deactivated as a protocol. At the end of your turn, you take AP Energy damage equal to the total number of active effects from this system."
         },
         {
-          "name": "Deactivate Magus Format",
+          "name": "Deactivate MAGUS Format",
           "activation": "Protocol",
           "detail": "Deactivate any active effects from this system."
         }
     ],
-    "description": "Gained from the <i>Magus Pilot: Rank III</i> pilot talent.",
+    "description": "",
     "license_id": ""
   },
   {
@@ -101,7 +36,7 @@
         "id": "tg_unique"
       }
     ],
-    "source": "VNDI",
+    "source": "",
     "license": "Caliburn",
     "license_level": 1,
     "effect": "",
@@ -134,7 +69,7 @@
         "id": "tg_unique"
       }
     ],
-    "source": "VNDI",
+    "source": "",
     "license": "Caliburn",
     "license_level": 3,
     "effect": "Expend a charge to deploy a Bit Stave hovering up to 3 spaces above any object or surface within Sensors and line of sight. Gain the \"Bit Stave Attack\" full action. Bit Staves cannot be recalled and expire at the end of the scene.",
