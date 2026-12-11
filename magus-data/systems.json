@@ -8,7 +8,7 @@
         "id": "tg_unique"
       }
     ],
-    "source": "",
+    "source": "VNDI",
     "license": "Caliburn",
     "license_level": 2,
     "effect": "Your mech gains the \"Activate MAGUS Format\" Protocol. While you have all \"Activate MAGUS Format\" effects active, increase Sensors by 5, and you may draw Sensors from any Drone you control within your mech's Sensors.",
@@ -24,6 +24,7 @@
           "detail": "Deactivate any active effects from this system."
         }
     ],
+    "type": "System",
     "description": "",
     "license_id": ""
   },
@@ -36,7 +37,7 @@
         "id": "tg_unique"
       }
     ],
-    "source": "",
+    "source": "VNDI",
     "license": "Caliburn",
     "license_level": 1,
     "effect": "",
@@ -52,6 +53,7 @@
           "detail": "If your targeted character is not a Drone, choose a Drone it controls. Gain control of the targeted or chosen Drone until the end of your next turn."
         }
     ],
+    "type": "System",
     "description": "",
     "license_id": "mf_magus"
   },
@@ -69,7 +71,7 @@
         "id": "tg_unique"
       }
     ],
-    "source": "",
+    "source": "VNDI",
     "license": "Caliburn",
     "license_level": 3,
     "effect": "Expend a charge to deploy a Bit Stave hovering up to 3 spaces above any object or surface within Sensors and line of sight. Gain the \"Bit Stave Attack\" full action. Bit Staves cannot be recalled and expire at the end of the scene.",
