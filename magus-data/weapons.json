@@ -25,7 +25,7 @@
             }
         ],
         "source": "VNDI",
-        "license": "Caliburn",
+        "license": "Aerial",
         "license_level": 2,
         "description": "",
         "license_id": "mf_magus"
@@ -36,7 +36,7 @@
         "mount": "Main",
         "type": "Nexus",
         "source": "VNDI",
-        "license": "Caliburn",
+        "license": "Aerial",
         "license_level": 3,
         "sp": 1,
         "tags":[
